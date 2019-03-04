@@ -1,0 +1,1 @@
+&copy; Copyright 2019 | Straight Coders
