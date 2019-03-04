@@ -1,1 +1,1 @@
-&copy; Copyright 2019 | Straight Coders
+&copy; Copyright 2019 | Straight Coders | Web Production
