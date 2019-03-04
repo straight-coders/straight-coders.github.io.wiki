@@ -1,8 +1,8 @@
 Contact Details of our Team Members
 
 Mona
-* 
-* 
+613-8595435
+elta0024@algonquincollege.com
 Boaming
 * 
 *
