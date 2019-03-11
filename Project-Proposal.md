@@ -58,10 +58,18 @@ Project management plan:
 2.	Service list page
 3.	Gallery page
 4.	Testimonial page/ Contact page 
+
 •	Communication:
 -	To get an easy and speedy connection between the team members, the team members have created a group on messenger to keep regular communication.
 -	Regular meetings between the group members every Monday.
 -	Assigning tasks for each group members using Git Hub issues.
+
+* Tasks:
+Rico ---> Home Page and branding
+Gurjeet + Boaming ---> Services Page
+Mona ---> Gallery Page
+Kyle ---> Contact Page + designing logos
+
 •	Project Timeline:
 March 11, 2019. Assigning Tasks for each member of the team +
 Creating Mock-up wireframes and designing a logo for the website
