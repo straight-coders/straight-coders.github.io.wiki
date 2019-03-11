@@ -49,3 +49,27 @@ Straight-Coders
 •	Students from different programs of Media and Design who do not have experience in the real world. This site helps them to gain experience and build their portfolio with projects implemented in the real world.
 
 •	Small businesses, entrepreneurs or startups who do not have enough budget to hire a design agency, but can ask students to get professional and inexpensive media and design services.
+-------------------------------------------------------
+
+Straight Coders Agency Website
+Project management plan:
+•	Project Description: The website will contain 5 pages:
+1.	Home page
+2.	Service list page
+3.	Gallery page
+4.	Testimonial page
+5.	Contact page 
+•	Communication:
+-	To get an easy and speedy connection between the team members, the team members have created a group on messenger to keep regular communication.
+-	Regular meetings between the group members every Monday.
+-	Assigning tasks for each group members using Git Hub issues.
+•	Project Timeline:
+April 11, 2019. Assigning Tasks for each member of the team +
+Creating Mock-up wireframes and designing a logo for the website
+April 18, 2019. Collecting data for the website and working on the wireframes
+April 25, 2019. Starting coding using sass, Bootstrap, jQuery, Gulp and Git
+May 1st, 2019. Continue working on the website procedures.
+May 8, 2019. Website testing
+May 15, 2019. Website final delivery
+
+----------------------------------
