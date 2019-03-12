@@ -17,15 +17,11 @@ Algonquin College, Web Production
 
 **Project Team:** Straight-Coders
 
-•	Rico Monden (040922017)
-
-•	Mona ElTahery (040841415)
-
-•	Baoming Jin (040894888)
-
-•	Kyle Hung (040932204)
-
-•	Gurjeet Singh (040907758)
+* Rico Monden (040922017)
+* Mona ElTahery (040841415)
+* Baoming Jin (040894888)
+* Kyle Hung (040932204)
+* Gurjeet Singh (040907758)
 
 
 
