@@ -23,7 +23,7 @@ Gurjeet Singh
 Design digital agency web site run by students
 
 **Project Summary:**
-This is an agency website that provides media and design students a place to work on real-world projects, and learn from their peers and monetize their work.
+This is an agency website that provides media and design students with a place to work on real-world projects, and learn from their peers and monetize their work.
 
 **Organization Name:**
 Algonquin College, Web Production
@@ -65,18 +65,18 @@ Project management plan:
 -	Assigning tasks for each group members using Git Hub issues.
 
 * Tasks:
-Rico ---> Home Page and branding
-Gurjeet + Boaming ---> Services Page
-Mona ---> Gallery Page
-Kyle ---> Contact Page + designing logos
+1. Rico ---> Home Page and branding
+2. Gurjeet + Boaming ---> Services Page
+3. Mona ---> Gallery Page
+4. Kyle ---> Contact Page + designing logos
 
 •	Project Timeline:
-March 11, 2019. Assigning Tasks for each member of the team +
+1. March 11, 2019. Assigning Tasks for each member of the team +
 Creating Mock-up wireframes and designing a logo for the website
-March 18, 2019. Collecting data for the website and working on the wireframes
-March 25, 2019. Starting coding using sass, Bootstrap, jQuery, Gulp and Git
-April 1st, 2019. Continue working on the website procedures.
-April 8, 2019. Website testing.
-April 15, 2019. Website final delivery.
+2. March 18, 2019. Collecting data for the website and working on the wireframes
+3. March 25, 2019. Starting coding using sass, Bootstrap, jQuery, Gulp and Git
+4. April 1st, 2019. Continue working on the website procedures.
+5. April 8, 2019. Website testing.
+6. April 15, 2019. Website final delivery.
 
 ----------------------------------
