@@ -2,7 +2,7 @@
 
 **Course Number**: 19W_MTM6330_010_020
 
-**Professor Name**: Abhay Sharma
+**Professor**: Abhay Sharma
 
 ***
 
