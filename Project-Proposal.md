@@ -45,10 +45,10 @@ Algonquin College, Web Production
 * Assigning tasks for each group members using Git Hub issues.
 
 **Tasks**:
-1. Rico ---> Home Page and branding
-2. Gurjeet + Boaming ---> Services Page
-3. Mona ---> Gallery Page
-4. Kyle ---> Contact Page + designing logos
+* Rico ---> Home Page and branding
+* Gurjeet + Boaming ---> Services Page
+* Mona ---> Gallery Page
+* Kyle ---> Contact Page + designing logos
 
 **Project Timeline**:
 * March 11, 2019. Assigning Tasks for each member of the team +
