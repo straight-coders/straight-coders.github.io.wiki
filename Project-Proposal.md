@@ -9,7 +9,7 @@
 ***
 
 ## Project Title:
-**Digital Design Agency Website run by students**
+**Digital Design Agency Website Run by Students**
 
 ## Project Summary:
 This Website will provide Media & Design students a platform to showcase their work and Work with clients on real-industry projects, and can learn from their peers and monetize their work.
