@@ -51,7 +51,9 @@ Straight-Coders
 -------------------------------------------------------
 
 Straight Coders Agency Website
+
 Project management plan:
+
 •	Project Description: The website will contain 4 pages:
 1.	Home page
 2.	Service list page
