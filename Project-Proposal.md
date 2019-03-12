@@ -33,37 +33,38 @@ Algonquin College, Web Production
 
 **Straight Coders Agency Website Project Management Plan**:
 
-•	Project Description: The website will contain 4 pages:
-1.	Home page
-2.	Service list page
-3.	Gallery page
-4.	Testimonial page/ Contact page 
+**Project Description**: The website will contain 4 pages:
+1. Home page
+1. Service list page
+1. Gallery page
+1. Testimonial page/ Contact page 
 
-•	Communication:
--	To get an easy and speedy connection between the team members, the team members have created a group on messenger to keep regular communication.
--	Regular meetings between the group members every Monday.
--	Assigning tasks for each group members using Git Hub issues.
+**Communication**:
+* To get an easy and speedy connection between the team members, the team members have created a group on messenger to keep regular communication.
+* Regular meetings between the group members every Monday.
+* Assigning tasks for each group members using Git Hub issues.
 
-* Tasks:
+**Tasks**:
 1. Rico ---> Home Page and branding
 2. Gurjeet + Boaming ---> Services Page
 3. Mona ---> Gallery Page
 4. Kyle ---> Contact Page + designing logos
 
-•	Project Timeline:
-1. March 11, 2019. Assigning Tasks for each member of the team +
-Creating Mock-up wireframes and designing a logo for the website
-2. March 18, 2019. Collecting data for the website and working on the wireframes
-3. March 25, 2019. Starting coding using sass, Bootstrap, jQuery, Gulp and Git
-4. April 1st, 2019. Continue working on the website procedures.
-5. April 8, 2019. Website testing.
-6. April 15, 2019. Website final delivery.
+**Project Timeline**:
+* March 11, 2019. Assigning Tasks for each member of the team +
+* Creating Mock-up wireframes and designing a logo for the website
+* March 18, 2019. Collecting data for the website and working on the wireframes
+* March 25, 2019. Starting coding using sass, Bootstrap, jQuery, Gulp and Git
+* April 1st, 2019. Continue working on the website procedures.
+* April 8, 2019. Website testing.
+* April 15, 2019. Website final delivery.
 
 ----------------------------------
 
 Date submitted: 2019/3/11
 
 ----------------------------------
+
 ***
 Welcome to the straight-coders.github.io wiki!
 
