@@ -1,3 +1,9 @@
+**Course Name**: Web Production
+
+**Course Number**: 19W_MTM6330_010_020
+
+**Professor Name**: Abhay Sharma
+
 **Project Title:** 
 Design digital agency web site run by students
 
@@ -11,15 +17,15 @@ Algonquin College, Web Production
 
 Straight-Coders
 
-•	Rico Monden
+•	Rico Monden (040922017)
 
-•	Mona ElTahery
+•	Mona ElTahery (040841415)
 
-•	Baoming Jin
+•	Baoming Jin (040894888)
 
-•	Kyle Hung
+•	Kyle Hung (040932204)
 
-•	Gurjeet Singh
+•	Gurjeet Singh (040907758)
 
 
 
@@ -58,32 +64,6 @@ Creating Mock-up wireframes and designing a logo for the website
 6. April 15, 2019. Website final delivery.
 
 ----------------------------------
-
-Course name: Web Production
-
-Course number: 19W_MTM6330_010_020
-
-Professor name: Abhay Sharma
-
-Student name: Baoming Jin
-
-Student number: 040894888
-
-Student name: Monden Rico
-
-Student number: 040922017
-
-Student name: Eltahery Mona
-
-Student number: 40841415
-
-Student name: Singh Gurjeet
-
-Student number: 040907758
-
-Student name: Hung Kyle
-
-Student number: 040932204
 
 Date submitted: 2019/3/11
 
