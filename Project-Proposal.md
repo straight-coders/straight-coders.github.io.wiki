@@ -1,37 +1,41 @@
-# Straight Coder Proposal for Webiste
+# Straight Coder Proposal for Website
 
-**Course Name**: Web Production
 
-**Course Number**: 19W_MTM6330_010_020
+* **## Course Name**: Web Production
 
-**Professor**: Abhay Sharma
+* **## Course Number**: 19W_MTM6330_020_010
+
+* **## /Client**: Abhay Sharma
 
 ***
 
-**Project Title:** 
-Design digital agency web site run by students
+**## Project Title:** 
+**> Design digital agency web site run by students**
 
-**Project Summary:**
+**## Project Summary:**
 This is an agency website that provides media and design students with a place to work on real-world projects, and learn from their peers and monetize their work.
 
-**Organization Name:**
+**## Organization Name:**
 Algonquin College, Web Production
 
-**Project Team:** Straight-Coders
+**## Project Team:** Straight-Coders
 
-* Rico Monden (040922017)
-* Mona ElTahery (040841415)
-* Baoming Jin (040894888)
-* Kyle Hung (040932204)
-* Gurjeet Singh (040907758)
+*  Rico Monden (040922017)
+*  Mona ElTahery (040841415)
+*  Baoming Jin (040894888)
+*  Kyle Hung (040932204)
+*  Gurjeet Singh (040907758)
 
 
 
-**Target Audience:**
+**## Target Audience:**
 * Students from different programs of Media and Design who do not have experience in the real world. This site helps them to gain experience and build their portfolio with projects implemented in the real world.
 
 * Small businesses, entrepreneurs or startups who do not have enough budget to hire a design agency, but can ask students to get professional and inexpensive media and design services.
--------------------------------------------------------
+
+
+***
+
 
 **Straight Coders Agency Website Project Management Plan**:
 
@@ -61,13 +65,18 @@ Algonquin College, Web Production
 * April 8, 2019. Website testing.
 * April 15, 2019. Website final delivery.
 
-----------------------------------
+
+***
+
 
 Date submitted: 2019/3/11
 
-----------------------------------
 
 ***
+
+
+***
+
 Welcome to the straight-coders.github.io wiki!
 
 mond0040 
