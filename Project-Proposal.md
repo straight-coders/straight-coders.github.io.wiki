@@ -15,9 +15,7 @@ This is an agency website that provides media and design students with a place t
 **Organization Name:**
 Algonquin College, Web Production
 
-**Project Team:**
-
-Straight-Coders
+**Project Team:** Straight-Coders
 
 •	Rico Monden (040922017)
 
