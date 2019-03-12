@@ -1,46 +1,50 @@
-# Straight Coder Proposal for Website
+#                                        Straight Coder Website Proposal
 
 * **Course Name:** Web Production
 
-* **Course Number:** 19W_MTM6330_020_010
+* **Course Number:** MTM6330 010
 
-* **Client:** Abhay Sharma
+* **Client/Professor:** Abhay Sharma
 
 ***
 
 ## Project Title:
-**> Design digital agency web site run by students**
+** Digital Design Agency Website run by students**
 
 ## Project Summary:
-This is an agency website that provides media and design students with a place to work on real-world projects, and learn from their peers and monetize their work.
+This Website will provide Media & Design students a platform to showcase their work and Work with clients on real-industry projects, and can learn from their peers and monetize their work.
 
 ## Organization Name:
-Algonquin College, Web Production
+Media and Design Department, Algonquin College.
 
 ## Project Team:
+### **Straight-Coders**
 
-**Straight-Coders**
-
-*  Rico Monden (040922017)
-*  Mona ElTahery (040841415)
-*  Baoming Jin (040894888)
-*  Kyle Hung (040932204)
-*  Gurjeet Singh (040907758)
+*  Rico Monden    (040922017)
+*  Mona ElTahery  (040841415)
+*  Baoming Jin    (040894888)
+*  Kyle Hung      (040932204)
+*  Gurjeet Singh  (040907758)
 
 
 
 ## Target Audience:
-* Students from different programs of Media and Design who do not have experience in the real world. This site helps them to gain experience and build their portfolio with projects implemented in the real world.
 
-* Small businesses, entrepreneurs or startups who do not have enough budget to hire a design agency, but can ask students to get professional and inexpensive media and design services.
+### Primary Audience
+* Students from Media and Design programs who do not have industry experience and want to gain experience and build their portfolio with real client projects.
 
+### Secondary Audience
+* Small businesses, Entrepreneurs or startups who do not have enough budget to hire a design agency, but can ask students to get professional and inexpensive media and design services.
+
+### Tertiary Audience
+* Other agencies like Freelancer who also offer the same service for startup designers.
 
 ***
 
 
-**> _Straight Coders Agency Website Project Management Plan_**:
+# Straight Coders Website Project Management Plan
 
-## Project Description:
+## Project Layout:
 The website will contain 4 pages:
 1. Home page
 1. Service list page
@@ -48,50 +52,31 @@ The website will contain 4 pages:
 1. Testimonial page/ Contact page 
 
 ## Communication:
-* To get an easy and speedy connection between the team members, the team members have created a group on messenger to keep regular communication.
-* Regular meetings between the group members every Monday.
-* Assigning tasks for each group members using Git Hub issues.
+* To get an easy and speedy connection between the team members, the team members use messenger group to keep regular communication.
+* Regular meetings are held every Monday with team members.
+* GitHub issues are used to assign and keep track of tasks of the team members.
 
 ## Tasks:
-* Rico ---> Home Page and branding
+* Rico ---> Home Page & Branding
 * Gurjeet + Boaming ---> Services Page
 * Mona ---> Gallery Page
-* Kyle ---> Contact Page + designing logos
+* Kyle ---> Contact Page + LOGO Design
+
 
 # Project Timeline:
-* March 11, 2019. Assigning Tasks for each member of the team +
-* Creating Mock-up wireframes and designing a logo for the website
-* March 18, 2019. Collecting data for the website and working on the wireframes
-* March 25, 2019. Starting coding using sass, Bootstrap, jQuery, Gulp and Git
-* April 1st, 2019. Continue working on the website procedures.
-* April 8, 2019. Website testing.
-* April 15, 2019. Website final delivery.
+
+* 11-March-2019  |  Assigning Tasks for each member of the team.
+* 11-March-2019  |  Creating Mock-up wireframes and designing a logo for the website.
+* 18-March-2019  |  Collecting data for the website and working on the wireframes.
+* 25-March-2019  |  Starting coding using sass, Bootstrap, jQuery, Gulp and Git.
+* 1-April-2019   |  Continue working on the website procedures.
+* 8-April-2019   |  Website testing.
+* 15-April-2019  |  Website final delivery.
 
 
 ***
 
 
-_Date submitted: 2019/3/11_
+_Submition Date: 11-March-2019_
 
 ***
-
-_Welcome to the straight-coders.github.io wiki!_
-
-mond0040 
-=> Project Title, Project Summary, Organization Name, Project Team, Target Audience
-
-monaeltahery 
-=> project management plan
-
-BaomingJin 
-=> identify: student names, student numbers, course name, course number, professor, and date submitted
-
-KyleHung 
-=> The body of the proposal, Brief Summary(two or three paragraphs)
-
-Gurjeet Singh
-=> Finalize document
-
-
-
-
