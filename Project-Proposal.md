@@ -48,7 +48,7 @@ Straight-Coders
 
 •	Students from different programs of Media and Design who do not have experience in the real world. This site helps them to gain experience and build their portfolio with projects implemented in the real world.
 
-•	Small businesses, entrepreneurs or startups who do not have enough budget to hire a design agency, but can ask students to get professional and inexpensive media and design services.
+•Small businesses, entrepreneurs or startups who do not have enough budget to hire a design agency, but can ask students to get professional and inexpensive media and design services.
 -------------------------------------------------------
 
 Straight Coders Agency Website
