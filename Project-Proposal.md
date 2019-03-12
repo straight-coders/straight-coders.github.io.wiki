@@ -65,18 +65,18 @@ The website will contain 4 pages:
 
 # Project Timeline:
 
-* 11-March-2019  |  Assigning Tasks for each member of the team.
-* 11-March-2019  |  Creating Mock-up wireframes and designing a logo for the website.
-* 18-March-2019  |  Collecting data for the website and working on the wireframes.
-* 25-March-2019  |  Starting coding using sass, Bootstrap, jQuery, Gulp and Git.
-* 1-April-2019   |  Continue working on the website procedures.
-* 8-April-2019   |  Website testing.
-* 15-April-2019  |  Website final delivery.
+* 11-March-2019______Assigning Tasks for each member of the team.
+* 11-March-2019______Creating Mock-up wireframes and designing a logo for the website.
+* 18-March-2019______Collecting data for the website and working on the wireframes.
+* 25-March-2019______Starting coding using sass, Bootstrap, jQuery, Gulp and Git.
+* 1-April-2019_______Continue working on the website procedures.
+* 8-April-2019_______Website testing.
+* 15-April-2019______Website final delivery.
 
 
 ***
 
-
 _Submition Date: 11-March-2019_
+_Project Manager & Contact Person: Gurjeet Singh_
 
 ***
