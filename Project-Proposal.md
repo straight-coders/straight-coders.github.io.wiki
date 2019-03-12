@@ -50,9 +50,7 @@ Straight-Coders
 * Small businesses, entrepreneurs or startups who do not have enough budget to hire a design agency, but can ask students to get professional and inexpensive media and design services.
 -------------------------------------------------------
 
-Straight Coders Agency Website
-
-Project management plan:
+Straight Coders Agency Website Project Management Plan:
 
 •	Project Description: The website will contain 4 pages:
 1.	Home page
