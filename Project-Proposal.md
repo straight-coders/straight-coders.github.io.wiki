@@ -1,24 +1,25 @@
 # Straight Coder Proposal for Website
 
+* **Course Name:** Web Production
 
-* ## Course Name: Web Production
+* **Course Number:** 19W_MTM6330_020_010
 
-* ## Course Number: 19W_MTM6330_020_010
-
-* ## /Client: Abhay Sharma
+* **Client:** Abhay Sharma
 
 ***
 
-## Project Title:
+##Project Title:
 **> Design digital agency web site run by students**
 
-**## Project Summary:**
+## Project Summary:
 This is an agency website that provides media and design students with a place to work on real-world projects, and learn from their peers and monetize their work.
 
-**## Organization Name:**
+## Organization Name:
 Algonquin College, Web Production
 
-**## Project Team:** Straight-Coders
+## Project Team:
+
+**Straight-Coders**
 
 *  Rico Monden (040922017)
 *  Mona ElTahery (040841415)
