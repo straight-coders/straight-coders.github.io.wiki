@@ -76,7 +76,8 @@ The website will contain 4 pages:
 
 ***
 
-_Submition Date: 11-March-2019_
+**Submission Date:** 11-March-2019
+
 _Project Manager & Contact Person: Gurjeet Singh_
 
 ***
