@@ -5,11 +5,11 @@
 * **Course Number:** MTM6330 010
 
 * **Client/Professor:** Abhay Sharma
-
+* **Project Manager** & **Contact Person:** Gurjeet Singh
 ***
 
 ## Project Title:
-** Digital Design Agency Website run by students**
+**Digital Design Agency Website run by students**
 
 ## Project Summary:
 This Website will provide Media & Design students a platform to showcase their work and Work with clients on real-industry projects, and can learn from their peers and monetize their work.
@@ -56,11 +56,11 @@ The website will contain 4 pages:
 * Regular meetings are held every Monday with team members.
 * GitHub issues are used to assign and keep track of tasks of the team members.
 
-## Tasks:
-* Rico ---> Home Page & Branding
+## Coming Tasks:
+* Rico ----------------> Home Page & Branding
 * Gurjeet + Boaming ---> Services Page
-* Mona ---> Gallery Page
-* Kyle ---> Contact Page + LOGO Design
+* Mona ----------------> Gallery Page
+* Kyle ----------------> Contact Page + LOGO Design
 
 
 # Project Timeline:
@@ -77,7 +77,5 @@ The website will contain 4 pages:
 ***
 
 **Submission Date:** 11-March-2019
-
-_Project Manager & Contact Person: Gurjeet Singh_
 
 ***
