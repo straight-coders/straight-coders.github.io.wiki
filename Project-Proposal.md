@@ -8,7 +8,7 @@
 
 ***
 
-##Project Title:
+## Project Title:
 **> Design digital agency web site run by students**
 
 ## Project Summary:
@@ -29,7 +29,7 @@ Algonquin College, Web Production
 
 
 
-**## Target Audience:**
+## Target Audience:
 * Students from different programs of Media and Design who do not have experience in the real world. This site helps them to gain experience and build their portfolio with projects implemented in the real world.
 
 * Small businesses, entrepreneurs or startups who do not have enough budget to hire a design agency, but can ask students to get professional and inexpensive media and design services.
@@ -38,26 +38,27 @@ Algonquin College, Web Production
 ***
 
 
-**Straight Coders Agency Website Project Management Plan**:
+**> _Straight Coders Agency Website Project Management Plan_**:
 
-**Project Description**: The website will contain 4 pages:
+## Project Description:
+The website will contain 4 pages:
 1. Home page
 1. Service list page
 1. Gallery page
 1. Testimonial page/ Contact page 
 
-**Communication**:
+## Communication:
 * To get an easy and speedy connection between the team members, the team members have created a group on messenger to keep regular communication.
 * Regular meetings between the group members every Monday.
 * Assigning tasks for each group members using Git Hub issues.
 
-**Tasks**:
+## Tasks:
 * Rico ---> Home Page and branding
 * Gurjeet + Boaming ---> Services Page
 * Mona ---> Gallery Page
 * Kyle ---> Contact Page + designing logos
 
-**Project Timeline**:
+# Project Timeline:
 * March 11, 2019. Assigning Tasks for each member of the team +
 * Creating Mock-up wireframes and designing a logo for the website
 * March 18, 2019. Collecting data for the website and working on the wireframes
@@ -70,15 +71,11 @@ Algonquin College, Web Production
 ***
 
 
-Date submitted: 2019/3/11
-
-
-***
-
+_Date submitted: 2019/3/11_
 
 ***
 
-Welcome to the straight-coders.github.io wiki!
+_Welcome to the straight-coders.github.io wiki!_
 
 mond0040 
 => Project Title, Project Summary, Organization Name, Project Team, Target Audience
