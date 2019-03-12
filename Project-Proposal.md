@@ -81,7 +81,9 @@ Creating Mock-up wireframes and designing a logo for the website
 ----------------------------------
 
 Course name: Web Production
+
 Course number: 19W_MTM6330_010_020
+
 Professor name: Abhay Sharma
 Student name: Baoming Jin
 Student number: 040894888
