@@ -5,8 +5,8 @@ Mona
 elta0024@algonquincollege.com
 
 Boaming
-* 
-*
+613-261-3241
+jin00055@algonquinlive.com
 
 Rico
 * 
